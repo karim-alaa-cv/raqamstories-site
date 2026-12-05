@@ -1,0 +1,33 @@
+{
+  "_readme": "Add one object per published video, newest first. title, id (the 11-character YouTube video id), published (YYYY-MM-DD), summary (one line), sources (name, url, accessed YYYY-MM-DD, note). Optional: article (path to the written version, from the site root).",
+  "channelUrl": "https://www.youtube.com/@RaqamStories",
+  "videos": [
+    {
+      "id": "LZb9HAKfqq4",
+      "title": "16 جيجا رام… بيوصلك منها كام فعلاً؟",
+      "published": "2026-12-05",
+      "summary": "الموبايل مكتوب عليه 16 جيجا رام، والنظام شايف 14، وأكبر تطبيق على الشاشة مسموح له بـ10. الحلقة بتفكّ الأرقام من كود أندرويد الرسمي.",
+      "article": "blog/16gb-ram.html",
+      "sources": [
+        {
+          "name": "كود أندرويد الرسمي — Memory Limiter",
+          "url": "https://source.android.com/docs/core/perf/memory-limiter",
+          "accessed": "2026-12-05",
+          "note": "الذاكرة المحجوزة بين 500 ميجا وأكتر من 2 جيجا، وحد أدنى 14,336 ميجا لفئة 16 جيجا، وجدول الحدود: 16 جيجا 10/5/5 و8 جيجا 5/3/3"
+        },
+        {
+          "name": "كود أندرويد الرسمي — System memory budgets",
+          "url": "https://source.android.com/docs/core/perf/system-memory-budgets",
+          "accessed": "2026-12-05",
+          "note": "خلفية عن إزاي أندرويد بيقسّم ميزانيات الذاكرة بين خدمات النظام والتطبيقات"
+        },
+        {
+          "name": "ورقة آبل البحثية — Apple Intelligence Foundation Language Models (arXiv 2507.13575)",
+          "url": "https://arxiv.org/abs/2507.13575",
+          "accessed": "2026-12-05",
+          "note": "موديل على الجهاز بحجم 3 مليار بارامتر تقريبًا، مضغوط لـ2 بت لكل وزن"
+        }
+      ]
+    }
+  ]
+}
